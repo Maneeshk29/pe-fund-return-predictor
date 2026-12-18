@@ -1,5 +1,7 @@
 # Private Equity Fund Return Predictor
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![Last commit](https://img.shields.io/github/last-commit/Maneeshk29/pe-fund-return-predictor)
+
 A machine-learning system for forecasting private equity fund returns (net IRR) from historical performance, fund terms, portfolio risk indicators and market conditions. It compares **Ridge Regression, Random Forest and XGBoost** and evaluates them the way a screening model is used: train on older vintage years, test on newer ones.
 
 **Results page:** https://pe-fund-return-predictor.vercel.app
@@ -56,3 +58,7 @@ python src/train.py --test-from 2016  # trains, evaluates, saves results/
 On macOS, XGBoost needs the OpenMP runtime (`brew install libomp`).
 
 Built with Python, pandas, scikit-learn, XGBoost and matplotlib.
+
+## License
+
+[MIT](LICENSE) © Maneeshkumar Lillyprabhu
